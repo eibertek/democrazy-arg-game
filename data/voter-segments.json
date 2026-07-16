@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kirchnerismo-duro",
+    "label": "Kirchnerismo duro",
+    "description": "Base histórica del peronismo kirchnerista. Identitarios, priorizan la narrativa sobre los logros concretos.",
+    "population_pct": 12.0,
+    "affinity": { "lla": 2, "uxp": 55, "pro": 2, "ucr": 3, "fi": 6, "yabasta": 2, "otros": 3, "ninguno": 27 },
+    "hot_topics": ["derechos_humanos", "empleo", "estado"],
+    "blind_spots": ["corrupcion_propia", "inflacion_historica"],
+    "volatility": 0.1
+  },
+  {
+    "id": "peronismo-pj",
+    "label": "Peronismo PJ tradicional",
+    "description": "Peronistas de base, pragmáticos. Pueden apoyar distintas corrientes si representan los valores del movimiento.",
+    "population_pct": 10.0,
+    "affinity": { "lla": 5, "uxp": 40, "pro": 5, "ucr": 8, "fi": 8, "yabasta": 8, "otros": 4, "ninguno": 22 },
+    "hot_topics": ["empleo", "salarios", "pobreza"],
+    "blind_spots": ["corrupcion_propia"],
+    "volatility": 0.35
+  },
+  {
+    "id": "libertarios-convencidos",
+    "label": "Libertarios convencidos",
+    "description": "Adherentes ideológicos al liberalismo económico. Muy difíciles de perder si sos Milei.",
+    "population_pct": 10.0,
+    "affinity": { "lla": 85, "uxp": 1, "pro": 8, "ucr": 2, "fi": 0, "yabasta": 1, "otros": 1, "ninguno": 2 },
+    "hot_topics": ["gasto_publico", "impuestos", "libertad_individual", "dolarizacion"],
+    "blind_spots": ["ajuste_social"],
+    "volatility": 0.1
+  },
+  {
+    "id": "clase-media-bonaerense",
+    "label": "Clase media urbana bonaerense",
+    "description": "Sector sensible a la inflación y la inseguridad. Volátil, puede oscilar entre LLA, PRO y UCR.",
+    "population_pct": 7.0,
+    "affinity": { "lla": 35, "uxp": 13, "pro": 22, "ucr": 10, "fi": 4, "yabasta": 3, "otros": 3, "ninguno": 10 },
+    "hot_topics": ["inflacion", "seguridad", "economia", "impuestos"],
+    "blind_spots": [],
+    "volatility": 0.65
+  },
+  {
+    "id": "clase-media-interior",
+    "label": "Clase media del interior",
+    "description": "Provincias no metropolitanas. Más conservadores socialmente, sensibles al federalismo y la producción.",
+    "population_pct": 7.0,
+    "affinity": { "lla": 25, "uxp": 13, "pro": 18, "ucr": 22, "fi": 3, "yabasta": 4, "otros": 6, "ninguno": 9 },
+    "hot_topics": ["produccion", "federalismo", "campo"],
+    "blind_spots": [],
+    "volatility": 0.50
+  },
+  {
+    "id": "jovenes-urbanos",
+    "label": "Jóvenes urbanos",
+    "description": "18-30 años de grandes ciudades. Fragmentados ideológicamente, alta presencia en redes. Pueden ser muy volátiles.",
+    "population_pct": 11.0,
+    "affinity": { "lla": 30, "uxp": 12, "pro": 10, "ucr": 8, "fi": 12, "yabasta": 10, "otros": 4, "ninguno": 14 },
+    "hot_topics": ["libertad_individual", "empleo_jovenes", "tecnologia", "medioambiente"],
+    "blind_spots": [],
+    "volatility": 0.80
+  },
+  {
+    "id": "pobres-estructurales",
+    "label": "Pobres estructurales",
+    "description": "Sectores en situación de vulnerabilidad crónica. Priorizan asistencia directa y empleo. Históricamente ligados al peronismo.",
+    "population_pct": 13.0,
+    "affinity": { "lla": 8, "uxp": 37, "pro": 3, "ucr": 4, "fi": 10, "yabasta": 8, "otros": 2, "ninguno": 28 },
+    "hot_topics": ["pobreza", "planes_sociales", "empleo", "salud"],
+    "blind_spots": ["corrupcion_propia"],
+    "volatility": 0.30
+  },
+  {
+    "id": "campo-agro",
+    "label": "Sector agropecuario",
+    "description": "Productores rurales y agroindustriales. Muy sensibles a retenciones e intervención estatal en el campo.",
+    "population_pct": 4.0,
+    "affinity": { "lla": 40, "uxp": 3, "pro": 30, "ucr": 18, "fi": 1, "yabasta": 2, "otros": 3, "ninguno": 3 },
+    "hot_topics": ["campo", "retenciones", "tipo_de_cambio", "exportaciones"],
+    "blind_spots": [],
+    "volatility": 0.45
+  },
+  {
+    "id": "clase-alta",
+    "label": "Clase alta y empresariado",
+    "description": "Grandes empresarios y sector de mayores ingresos. Priorizan estabilidad económica y seguridad jurídica.",
+    "population_pct": 3.0,
+    "affinity": { "lla": 45, "uxp": 3, "pro": 35, "ucr": 10, "fi": 0, "yabasta": 1, "otros": 3, "ninguno": 3 },
+    "hot_topics": ["economia", "seguridad_juridica", "impuestos", "apertura_mercados"],
+    "blind_spots": [],
+    "volatility": 0.35
+  },
+  {
+    "id": "izquierda-militante",
+    "label": "Izquierda militante",
+    "description": "Activistas de organizaciones sociales, sindicales y políticas de izquierda. Núcleo duro del FIT.",
+    "population_pct": 4.0,
+    "affinity": { "lla": 0, "uxp": 8, "pro": 0, "ucr": 2, "fi": 81, "yabasta": 4, "otros": 1, "ninguno": 4 },
+    "hot_topics": ["derechos_laborales", "feminismo", "derechos_humanos", "antiimperialismo"],
+    "blind_spots": ["corrupcion_propia"],
+    "volatility": 0.08
+  },
+  {
+    "id": "evangelicos",
+    "label": "Evangélicos y conservadores sociales",
+    "description": "Votantes con valores religiosos conservadores. Sensibles a temas de familia y contra el aborto.",
+    "population_pct": 5.0,
+    "affinity": { "lla": 35, "uxp": 10, "pro": 20, "ucr": 10, "fi": 2, "yabasta": 8, "otros": 7, "ninguno": 8 },
+    "hot_topics": ["valores_familia", "seguridad", "educacion"],
+    "blind_spots": [],
+    "volatility": 0.40
+  },
+  {
+    "id": "radicales-historicos",
+    "label": "Radicales históricos",
+    "description": "Base del radicalismo clásico. Republicanos, institucionalistas. Pueden irse a LLA o PRO si el candidato los decepciona.",
+    "population_pct": 6.0,
+    "affinity": { "lla": 15, "uxp": 3, "pro": 20, "ucr": 52, "fi": 3, "yabasta": 2, "otros": 2, "ninguno": 3 },
+    "hot_topics": ["republicanismo", "instituciones", "educacion", "salud"],
+    "blind_spots": [],
+    "volatility": 0.40
+  },
+  {
+    "id": "indecisos-apoliticos",
+    "label": "Indecisos y apáticos",
+    "description": "No se identifican con ningún partido. Votan poco o en blanco. Difíciles de movilizar pero pueden cambiar resultados.",
+    "population_pct": 7.0,
+    "affinity": { "lla": 12, "uxp": 7, "pro": 8, "ucr": 6, "fi": 4, "yabasta": 8, "otros": 4, "ninguno": 51 },
+    "hot_topics": ["anti_politica", "corrupcion", "cambio"],
+    "blind_spots": [],
+    "volatility": 0.90
+  }
+]

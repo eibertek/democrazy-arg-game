@@ -1,0 +1,163 @@
+[
+  {
+    "id": "c5n",
+    "label": "C5N",
+    "logo": "/media/c5n.png",
+    "description": "Canal kirchnerista. Audiencia afín al peronismo. Preguntas incómodas si sos de derecha.",
+    "tone": "adversarial_for_right",
+    "reach_by_segment": {
+      "kirchnerismo-duro": 0.85,
+      "peronismo-pj": 0.70,
+      "pobres-estructurales": 0.55,
+      "clase-media-bonaerense": 0.25,
+      "clase-media-interior": 0.15,
+      "jovenes-urbanos": 0.20,
+      "libertarios-convencidos": 0.05,
+      "clase-alta": 0.05,
+      "campo-agro": 0.10,
+      "izquierda-militante": 0.40,
+      "evangelicos": 0.20,
+      "radicales-historicos": 0.20,
+      "indecisos-apoliticos": 0.15
+    },
+    "turns_cooldown": 3
+  },
+  {
+    "id": "ln-plus",
+    "label": "LN+",
+    "logo": "/media/ln-plus.png",
+    "description": "Canal de La Nación. Audiencia de centroderecha y libertarios. Preguntas incómodas si sos de izquierda.",
+    "tone": "adversarial_for_left",
+    "reach_by_segment": {
+      "kirchnerismo-duro": 0.05,
+      "peronismo-pj": 0.10,
+      "pobres-estructurales": 0.08,
+      "clase-media-bonaerense": 0.65,
+      "clase-media-interior": 0.50,
+      "jovenes-urbanos": 0.30,
+      "libertarios-convencidos": 0.80,
+      "clase-alta": 0.85,
+      "campo-agro": 0.70,
+      "izquierda-militante": 0.05,
+      "evangelicos": 0.45,
+      "radicales-historicos": 0.55,
+      "indecisos-apoliticos": 0.25
+    },
+    "turns_cooldown": 3
+  },
+  {
+    "id": "tn",
+    "label": "TN",
+    "logo": "/media/tn.png",
+    "description": "Todo Noticias. Alcance masivo y relativamente neutral. Buen espacio para llegar a indecisos.",
+    "tone": "neutral",
+    "reach_by_segment": {
+      "kirchnerismo-duro": 0.30,
+      "peronismo-pj": 0.45,
+      "pobres-estructurales": 0.30,
+      "clase-media-bonaerense": 0.70,
+      "clase-media-interior": 0.60,
+      "jovenes-urbanos": 0.40,
+      "libertarios-convencidos": 0.45,
+      "clase-alta": 0.60,
+      "campo-agro": 0.55,
+      "izquierda-militante": 0.20,
+      "evangelicos": 0.50,
+      "radicales-historicos": 0.60,
+      "indecisos-apoliticos": 0.40
+    },
+    "turns_cooldown": 2
+  },
+  {
+    "id": "radio-nacional",
+    "label": "Radio Nacional",
+    "logo": "/media/radio-nacional.png",
+    "description": "Radio pública de alcance federal. Llega bien al interior y a adultos mayores.",
+    "tone": "neutral_left",
+    "reach_by_segment": {
+      "kirchnerismo-duro": 0.50,
+      "peronismo-pj": 0.55,
+      "pobres-estructurales": 0.45,
+      "clase-media-bonaerense": 0.30,
+      "clase-media-interior": 0.65,
+      "jovenes-urbanos": 0.15,
+      "libertarios-convencidos": 0.10,
+      "clase-alta": 0.15,
+      "campo-agro": 0.50,
+      "izquierda-militante": 0.35,
+      "evangelicos": 0.40,
+      "radicales-historicos": 0.50,
+      "indecisos-apoliticos": 0.30
+    },
+    "turns_cooldown": 2
+  },
+  {
+    "id": "infobae",
+    "label": "Infobae (entrevista escrita)",
+    "logo": "/media/infobae.png",
+    "description": "Portal digital masivo. Llega bien a lectores jóvenes y clase media urbana.",
+    "tone": "neutral_right",
+    "reach_by_segment": {
+      "kirchnerismo-duro": 0.20,
+      "peronismo-pj": 0.25,
+      "pobres-estructurales": 0.10,
+      "clase-media-bonaerense": 0.75,
+      "clase-media-interior": 0.45,
+      "jovenes-urbanos": 0.65,
+      "libertarios-convencidos": 0.60,
+      "clase-alta": 0.70,
+      "campo-agro": 0.50,
+      "izquierda-militante": 0.15,
+      "evangelicos": 0.35,
+      "radicales-historicos": 0.50,
+      "indecisos-apoliticos": 0.35
+    },
+    "turns_cooldown": 2
+  },
+  {
+    "id": "pagina12",
+    "label": "Página 12",
+    "logo": "/media/pagina12.png",
+    "description": "Diario progresista e izquierdista. Audiencia afín al kirchnerismo y la izquierda.",
+    "tone": "adversarial_for_right",
+    "reach_by_segment": {
+      "kirchnerismo-duro": 0.65,
+      "peronismo-pj": 0.40,
+      "pobres-estructurales": 0.20,
+      "clase-media-bonaerense": 0.20,
+      "clase-media-interior": 0.10,
+      "jovenes-urbanos": 0.35,
+      "libertarios-convencidos": 0.02,
+      "clase-alta": 0.05,
+      "campo-agro": 0.05,
+      "izquierda-militante": 0.70,
+      "evangelicos": 0.05,
+      "radicales-historicos": 0.15,
+      "indecisos-apoliticos": 0.10
+    },
+    "turns_cooldown": 3
+  },
+  {
+    "id": "twitch-stream",
+    "label": "Twitch / streaming",
+    "logo": "/media/twitch.png",
+    "description": "Streamers políticos. Alcance masivo entre jóvenes. Formato informal y sin guión.",
+    "tone": "variable",
+    "reach_by_segment": {
+      "kirchnerismo-duro": 0.10,
+      "peronismo-pj": 0.10,
+      "pobres-estructurales": 0.15,
+      "clase-media-bonaerense": 0.25,
+      "clase-media-interior": 0.20,
+      "jovenes-urbanos": 0.85,
+      "libertarios-convencidos": 0.50,
+      "clase-alta": 0.15,
+      "campo-agro": 0.10,
+      "izquierda-militante": 0.30,
+      "evangelicos": 0.15,
+      "radicales-historicos": 0.10,
+      "indecisos-apoliticos": 0.55
+    },
+    "turns_cooldown": 2
+  }
+]

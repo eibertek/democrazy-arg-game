@@ -1,0 +1,53 @@
+[
+  {
+    "id": "milei",
+    "name": "Javier Milei",
+    "partyId": "lla",
+    "role": "Candidato presidencial",
+    "portrait": "/candidates/milei.jpg",
+    "bio": "Economista y político libertario. Propone la dolarización, el achicamiento del Estado y la eliminación del Banco Central.",
+    "baseStats": {
+      "charisma": 85,
+      "politicalSkill": 60,
+      "mediaPresence": 90,
+      "corruption": 10
+    },
+    "strongTopics": ["economia", "gasto_publico", "libertad_individual"],
+    "weakTopics": ["diplomacia", "relaciones_exteriores"],
+    "playable": true
+  },
+  {
+    "id": "kicillof",
+    "name": "Axel Kicillof",
+    "partyId": "uxp",
+    "role": "Candidato presidencial",
+    "portrait": "/candidates/kicillof.jpg",
+    "bio": "Economista y político kirchnerista, gobernador de la provincia de Buenos Aires. Propone el rol activo del Estado en la economía.",
+    "baseStats": {
+      "charisma": 65,
+      "politicalSkill": 80,
+      "mediaPresence": 70,
+      "corruption": 40
+    },
+    "strongTopics": ["empleo", "educacion", "derechos_sociales"],
+    "weakTopics": ["seguridad", "inflacion"],
+    "playable": true
+  },
+  {
+    "id": "bregman",
+    "name": "Miriam Bregman",
+    "partyId": "fi",
+    "role": "Candidata presidencial",
+    "portrait": "/candidates/bregman.jpg",
+    "bio": "Abogada y política de izquierda. Propone la nationalización de recursos estratégicos, derechos laborales y feminismo.",
+    "baseStats": {
+      "charisma": 75,
+      "politicalSkill": 70,
+      "mediaPresence": 65,
+      "corruption": 5
+    },
+    "strongTopics": ["derechos_laborales", "feminismo", "derechos_humanos"],
+    "weakTopics": ["economia_mercado", "seguridad"],
+    "playable": true
+  }
+]

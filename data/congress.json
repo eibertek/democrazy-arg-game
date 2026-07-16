@@ -1,0 +1,37 @@
+{
+  "diputados": {
+    "total": 257,
+    "composition": {
+      "lla": 95,
+      "uxp": 99,
+      "pro": 37,
+      "ucr": 34,
+      "fi": 10,
+      "yabasta": 0,
+      "otros": 22,
+      "ninguno": 0
+    },
+    "seats_up_next_election": 128,
+    "term_years": 4,
+    "renewal_every_years": 2
+  },
+  "senado": {
+    "total": 72,
+    "composition": {
+      "lla": 21,
+      "uxp": 33,
+      "pro": 6,
+      "ucr": 13,
+      "fi": 2,
+      "yabasta": 0,
+      "otros": 7,
+      "ninguno": 0
+    },
+    "seats_up_next_election": 24,
+    "term_years": 6,
+    "renewal_every_years": 2,
+    "seats_per_province": 3,
+    "majority_seats": 2,
+    "minority_seats": 1
+  }
+}

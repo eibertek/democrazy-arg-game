@@ -1,0 +1,58 @@
+[
+  {
+    "id": "lla",
+    "label": "La Libertad Avanza",
+    "shortLabel": "LLA",
+    "color": "#9B59B6",
+    "ideology": "libertarismo"
+  },
+  {
+    "id": "uxp",
+    "label": "Unión por la Patria",
+    "shortLabel": "UxP",
+    "color": "#3498DB",
+    "ideology": "peronismo-kirchnerismo"
+  },
+  {
+    "id": "pro",
+    "label": "PRO",
+    "shortLabel": "PRO",
+    "color": "#F39C12",
+    "ideology": "centroderecha"
+  },
+  {
+    "id": "ucr",
+    "label": "Unión Cívica Radical",
+    "shortLabel": "UCR",
+    "color": "#E74C3C",
+    "ideology": "radicalismo"
+  },
+  {
+    "id": "fi",
+    "label": "Frente de Izquierda",
+    "shortLabel": "FIT",
+    "color": "#C0392B",
+    "ideology": "izquierda-trotskista"
+  },
+  {
+    "id": "yabasta",
+    "label": "Ya Basta",
+    "shortLabel": "YB",
+    "color": "#27AE60",
+    "ideology": "antiestablishment"
+  },
+  {
+    "id": "otros",
+    "label": "Otros",
+    "shortLabel": "Otros",
+    "color": "#7F8C8D",
+    "ideology": "varios"
+  },
+  {
+    "id": "ninguno",
+    "label": "Ninguno / Indeciso",
+    "shortLabel": "—",
+    "color": "#BDC3C7",
+    "ideology": "apolitico"
+  }
+]

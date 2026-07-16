@@ -1,0 +1,299 @@
+[
+  {
+    "id": "dec-presupuesto-001",
+    "topic": "economia",
+    "title": "Proyecto de presupuesto nacional",
+    "description": "Llegó el momento de definir el presupuesto del año. Las opciones reflejan distintas visiones del rol del Estado.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ajuste fuerte: reducir el déficit a toda costa. Menos gasto en obra pública y subsidios.",
+        "indicatorEffects": { "economy": 8, "poverty": 6, "employment": -5 },
+        "segmentEffects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "ninguno": -5 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "pro": 2, "ninguno": -6 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 4, "fi": 3, "lla": -7 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Equilibrio: recorte selectivo manteniendo programas sociales prioritarios.",
+        "indicatorEffects": { "economy": 3, "poverty": 1, "employment": -1 },
+        "segmentEffects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -3, "lla": 2, "uxp": 1 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 2, "ninguno": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Expansión: aumentar el gasto en infraestructura, salud y educación. Financiado con emisión.",
+        "indicatorEffects": { "economy": -5, "poverty": -4, "employment": 4 },
+        "segmentEffects": [
+          { "segmentId": "pobres-estructurales", "delta": { "fi": 3, "uxp": 4, "lla": -7 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 6, "ninguno": -6 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 6, "lla": -6 } },
+          { "segmentId": "clase-alta", "delta": { "ninguno": 5, "lla": -3, "pro": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec-seguridad-001",
+    "topic": "seguridad",
+    "title": "Plan de seguridad nacional",
+    "description": "Los índices de delito subieron en las principales ciudades. El Ministerio del Interior propone distintos enfoques.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mano dura: más fuerzas en las calles, reformas al código penal, tolerancia cero.",
+        "indicatorEffects": { "security": 10, "poverty": 2 },
+        "segmentEffects": [
+          { "segmentId": "evangelicos", "delta": { "lla": 4, "uxp": 2, "fi": -6 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 4, "ninguno": -4 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 5, "lla": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 6, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Enfoque integral: inversión en prevención, trabajo social y reforma penitenciaria.",
+        "indicatorEffects": { "security": 4, "poverty": -3, "employment": 2 },
+        "segmentEffects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 2, "uxp": 2, "ninguno": -4 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": 2, "lla": -1, "uxp": -1 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec-empleo-001",
+    "topic": "empleo",
+    "title": "Reforma laboral",
+    "description": "El mercado laboral está estancado. El gobierno define su postura sobre las condiciones de contratación.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desregulación: facilitar la contratación y el despido para estimular la inversión privada.",
+        "indicatorEffects": { "employment": 6, "economy": 4 },
+        "segmentEffects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 5, "ninguno": -5 } },
+          { "segmentId": "campo-agro", "delta": { "lla": 3, "pro": 2, "ninguno": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 7, "lla": -7 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Obra pública masiva: el Estado como empleador de última instancia.",
+        "indicatorEffects": { "employment": 5, "economy": -4, "poverty": -3 },
+        "segmentEffects": [
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 5, "ninguno": -5 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 4, "fi": 2, "ninguno": -6 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 6, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Incentivos a PyMEs: créditos blandos y reducción de cargas para pequeñas empresas.",
+        "indicatorEffects": { "employment": 4, "economy": 2 },
+        "segmentEffects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "uxp": 2, "ninguno": -5 } },
+          { "segmentId": "clase-media-interior", "delta": { "ucr": 2, "lla": 2, "ninguno": -4 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec-educacion-001",
+    "topic": "educacion",
+    "title": "Financiamiento universitario",
+    "description": "Las universidades nacionales piden actualización presupuestaria. El Congreso debe votar.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Financiamiento pleno: actualización por inflación más inversión en infraestructura.",
+        "indicatorEffects": { "poverty": -2, "employment": 2 },
+        "segmentEffects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 3, "uxp": 3, "lla": -6 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 4, "ninguno": -4 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Actualización parcial con auditoría del gasto universitario.",
+        "indicatorEffects": { "economy": 1 },
+        "segmentEffects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -2, "lla": 1, "uxp": 1 } },
+          { "segmentId": "radicales-historicos", "delta": { "ninguno": 2, "ucr": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Congelamiento: sin aumento hasta resolver el déficit fiscal.",
+        "indicatorEffects": { "economy": 3 },
+        "segmentEffects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": 8, "lla": -5, "uxp": -3 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 3, "ninguno": -3 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 8, "lla": -8 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec-inflacion-001",
+    "topic": "economia",
+    "title": "Plan anti-inflacionario",
+    "description": "La inflación mensual superó el 5% por tercer mes consecutivo. El equipo económico presenta opciones.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shock monetario: subir tasas al 150% anual y cortar la emisión.",
+        "indicatorEffects": { "economy": 6, "employment": -6, "poverty": 5 },
+        "segmentEffects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 5, "ninguno": -5 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 6, "ninguno": -6 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 4, "fi": 3, "lla": -7 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Acuerdo de precios con supermercados y grandes productores.",
+        "indicatorEffects": { "economy": 2, "poverty": -1 },
+        "segmentEffects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 4, "ninguno": -4 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -2, "lla": 1, "uxp": 1 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Gradualismo: reducción progresiva del déficit sin medidas de shock.",
+        "indicatorEffects": { "economy": 3, "poverty": 1 },
+        "segmentEffects": [
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -2, "lla": 1, "uxp": 1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec-pobreza-001",
+    "topic": "social",
+    "title": "Plan de emergencia social",
+    "description": "Los índices de pobreza superaron el 45%. Las organizaciones sociales exigen una respuesta del gobierno.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Refuerzo de transferencias: bono extraordinario para los sectores más vulnerables.",
+        "indicatorEffects": { "poverty": -8, "economy": -3 },
+        "segmentEffects": [
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 4, "fi": 3, "ninguno": -7 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 4, "ninguno": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 5, "lla": -5 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Empleo transitorio: planes de trabajo en municipios con contraprestación.",
+        "indicatorEffects": { "poverty": -4, "employment": 3, "economy": -1 },
+        "segmentEffects": [
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 4, "ninguno": -4 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 2, "fi": 2, "ninguno": -4 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "ninguno": -3, "uxp": 2, "otros": 1 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Confianza en el mercado: no intervenir, esperar que el crecimiento derrame hacia abajo.",
+        "indicatorEffects": { "poverty": 4, "economy": 2 },
+        "segmentEffects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "ninguno": -4 } },
+          { "segmentId": "pobres-estructurales", "delta": { "ninguno": 8, "lla": -8 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 7, "lla": -7 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec-energia-001",
+    "topic": "economia",
+    "title": "Tarifas de servicios públicos",
+    "description": "Los subsidios a la energía cuestan 2 puntos del PBI. El gobierno decide qué hacer.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quita total de subsidios: tarifas a precio de mercado.",
+        "indicatorEffects": { "economy": 7, "poverty": 6 },
+        "segmentEffects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": 7, "lla": -4, "uxp": -3 } },
+          { "segmentId": "pobres-estructurales", "delta": { "fi": 4, "uxp": 4, "lla": -8 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "ninguno": -4 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Segmentación: subsidios focalizados solo en sectores de bajos ingresos.",
+        "indicatorEffects": { "economy": 3, "poverty": 1 },
+        "segmentEffects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": 3, "lla": -2, "uxp": -1 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 2, "fi": 1, "ninguno": -3 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Mantener los subsidios: proteger el bolsillo de la gente.",
+        "indicatorEffects": { "economy": -4, "poverty": -2 },
+        "segmentEffects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "ninguno": -5 } },
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 4, "ninguno": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 6, "lla": -6 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec-relaciones-001",
+    "topic": "internacional",
+    "title": "Acuerdo con el FMI",
+    "description": "El FMI ofrece un nuevo préstamo con condicionalidades. Argentina necesita los dólares.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Firmar el acuerdo y cumplir las metas de ajuste fiscal.",
+        "indicatorEffects": { "economy": 6, "poverty": 4, "employment": -3 },
+        "segmentEffects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "pro": 3, "ninguno": -7 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 7, "lla": -7 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": 4, "fi": 2, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Negociar condiciones más favorables antes de firmar.",
+        "indicatorEffects": { "economy": 1 },
+        "segmentEffects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -2, "lla": 1, "uxp": 1 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 2, "ninguno": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Rechazar el acuerdo y buscar financiamiento alternativo.",
+        "indicatorEffects": { "economy": -6, "poverty": -2 },
+        "segmentEffects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 6, "ninguno": -6 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "clase-alta", "delta": { "ninguno": 8, "lla": -5, "pro": -3 } },
+          { "segmentId": "campo-agro", "delta": { "ninguno": 6, "lla": -3, "pro": -3 } }
+        ]
+      }
+    ]
+  }
+]

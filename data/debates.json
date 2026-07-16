@@ -1,0 +1,448 @@
+[
+  {
+    "id": "deb-dolarizacion",
+    "topic": "dolarizacion",
+    "asker_party": "uxp",
+    "text": "Unión por la Patria pregunta: '¿Cómo piensan implementar la dolarización sin destruir el poder adquisitivo de los trabajadores?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La dolarización termina con la inflación de una vez. Es un sacrificio temporal para una estabilidad permanente. El peso ya destruyó suficientes salarios.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "uxp": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "uxp": -2 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 3, "uxp": -2 } },
+          { "segmentId": "pobres-estructurales", "delta": { "lla": -2, "uxp": 3 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 3, "lla": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "La transición será gradual y el Estado acompañará a los sectores vulnerables. La estabilidad monetaria beneficia especialmente a los que menos tienen.",
+        "effects": [
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 4, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "uxp": -1 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 2, "uxp": -1 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-ajuste-pobreza",
+    "topic": "economia",
+    "asker_party": "fi",
+    "text": "Frente de Izquierda pregunta: '¿Puede explicar por qué su ajuste aumentó la pobreza al 60% mientras los especuladores financieros ganaron fortunas récord?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Heredamos una economía destruida. El ajuste fue la única salida para evitar una hiperinflación que hubiera empobrecido aún más al pueblo argentino.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "fi": -2 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 3, "fi": -2 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 2, "fi": -1 } },
+          { "segmentId": "pobres-estructurales", "delta": { "fi": 2, "lla": -2 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 3, "lla": -2 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "El impacto en los sectores más vulnerables fue real y doloroso. Trabajamos en programas de contención y la recuperación ya empieza a sentirse.",
+        "effects": [
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "fi": -1 } },
+          { "segmentId": "pobres-estructurales", "delta": { "lla": 1, "fi": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": 2, "fi": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-planes-sociales",
+    "topic": "planes_sociales",
+    "asker_party": "uxp",
+    "text": "UxP pregunta: '¿Qué va a pasar con los 5 millones de familias que dependen de los planes sociales si los eliminan sin alternativas reales?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los planes sociales son una trampa de la que vamos a sacar a la gente dándoles trabajo real en un país donde el Estado no les robe con inflación.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "uxp": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "uxp": -1 } },
+          { "segmentId": "pobres-estructurales", "delta": { "lla": -3, "uxp": 4 } },
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 3, "lla": -2 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 1, "ninguno": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Vamos a transformar los planes en empleo formal. Ninguna familia quedará sin protección durante la transición al trabajo genuino.",
+        "effects": [
+          { "segmentId": "pobres-estructurales", "delta": { "lla": 2, "uxp": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "uxp": -1 } },
+          { "segmentId": "evangelicos", "delta": { "lla": 2, "uxp": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-seguridad",
+    "topic": "seguridad",
+    "asker_party": "pro",
+    "text": "PRO pregunta: '¿Cuál es su plan concreto para bajar la inseguridad? Los argentinos no pueden salir a la calle sin miedo.'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Mano dura. Más policías, más cárceles, menos garantismo que libera delincuentes. El orden es la base de la libertad.",
+        "effects": [
+          { "segmentId": "evangelicos", "delta": { "lla": 4, "pro": -2, "fi": -1 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "pro": -2 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 3, "pro": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 2, "lla": -1 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 2, "lla": -2 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "La seguridad requiere presencia policial pero también políticas sociales. No existe seguridad sin trabajo, educación y oportunidades.",
+        "effects": [
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "pro": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": 2, "pro": -1 } },
+          { "segmentId": "pobres-estructurales", "delta": { "lla": 2, "pro": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-jubilaciones",
+    "topic": "jubilaciones",
+    "asker_party": "uxp",
+    "text": "UxP pregunta: '¿Cómo justifican el veto a la fórmula de actualización jubilatoria? Los jubilados perdieron la mitad de su poder adquisitivo.'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El déficit no se financia con magia. Esa fórmula era fiscalmente irresponsable y hubiera vuelto a quemar a los jubilados con inflación.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "uxp": -2 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 3, "uxp": -2 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": -1, "uxp": 2 } },
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 4, "lla": -2 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 2, "lla": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Los jubilados van a recuperar poder adquisitivo a medida que baje la inflación. Es la única forma sostenible de mejorar sus ingresos reales.",
+        "effects": [
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "uxp": -1 } },
+          { "segmentId": "radicales-historicos", "delta": { "lla": 2, "ucr": -1 } },
+          { "segmentId": "evangelicos", "delta": { "lla": 2, "uxp": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-derechos-humanos",
+    "topic": "derechos_humanos",
+    "asker_party": "fi",
+    "text": "FIT-U pregunta: '¿Por qué referentes de su espacio cuestionan los juicios a los genocidas de la última dictadura cívico-militar?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los crímenes de la dictadura son condenables. Pero también condenamos los de la guerrilla. La teoría de los dos demonios es la posición honesta.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 3, "fi": -2 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 2, "fi": -1 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 3, "lla": -3 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 3, "lla": -3 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": -1, "fi": 1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Los juicios deben continuar. El Estado de derecho exige que los crímenes de lesa humanidad sean juzgados sin importar quién los cometió.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": 3, "fi": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 2, "ninguno": -2 } },
+          { "segmentId": "radicales-historicos", "delta": { "lla": 2, "ucr": -1 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": -2, "fi": 1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-retenciones",
+    "topic": "retenciones",
+    "asker_party": "pro",
+    "text": "PRO pregunta: '¿Cuándo van a eliminar las retenciones que ahogan al campo argentino y frenan las exportaciones que el país necesita?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Las retenciones se eliminan gradualmente. El campo es el motor de la economía argentina y hay que liberarlo para crecer.",
+        "effects": [
+          { "segmentId": "campo-agro", "delta": { "lla": 5, "pro": -2, "uxp": -2 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 3, "pro": -2 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 3, "pro": -2 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 2, "lla": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Las eliminaremos cuando el equilibrio fiscal lo permita. Mientras tanto generamos previsibilidad para los productores del interior.",
+        "effects": [
+          { "segmentId": "campo-agro", "delta": { "lla": 3, "pro": -1 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 2, "pro": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 2, "ninguno": -1 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 1, "pro": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-educacion",
+    "topic": "educacion",
+    "asker_party": "fi",
+    "text": "FIT-U pregunta: '¿Cómo justifican recortar el presupuesto universitario mientras hablan de progreso y movilidad social para todos los argentinos?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La universidad pública tiene que rendir cuentas. Con mejor gestión y sin corrupción se logra más con el mismo presupuesto. El derroche terminó.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "fi": -2 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 3, "fi": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 3, "lla": -3 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 2, "lla": -2 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 3, "lla": -2 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Defendemos la universidad pública y gratuita. El presupuesto se actualizará a medida que se normalice la economía.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": 3, "fi": -2 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "radicales-historicos", "delta": { "lla": 2, "ucr": -1 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": -1, "fi": 1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-salud",
+    "topic": "salud",
+    "asker_party": "uxp",
+    "text": "UxP pregunta: '¿Qué pasa con los hospitales que no tienen medicamentos básicos? ¿Su gobierno privatiza la salud de los que menos tienen?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La salud pública sigue siendo prioritaria. Reorganizamos el gasto para que llegue donde más se necesita y no se pierda en corrupción.",
+        "effects": [
+          { "segmentId": "pobres-estructurales", "delta": { "lla": 2, "uxp": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "uxp": -1 } },
+          { "segmentId": "evangelicos", "delta": { "lla": 2, "uxp": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "El sector privado complementa la salud pública. Más opciones significa mejor atención. El Estado garantiza la cobertura básica para todos.",
+        "effects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "uxp": -2 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 3, "uxp": -1 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 3, "lla": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 1, "uxp": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-federalismo",
+    "topic": "federalismo",
+    "asker_party": "ucr",
+    "text": "UCR pregunta: '¿Cómo garantizan que la coparticipación llegue equitativamente a las provincias sin usarla como herramienta de presión política?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Vamos a establecer reglas automáticas para la coparticipación. Sin discrecionalidad ni extorsión política a los gobernadores que no alinean.",
+        "effects": [
+          { "segmentId": "radicales-historicos", "delta": { "lla": 4, "ucr": -2 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 3, "ucr": -1 } },
+          { "segmentId": "campo-agro", "delta": { "lla": 2, "ucr": -1 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 2, "lla": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "El federalismo requiere diálogo. Vamos a acordar con los gobernadores pautas de transparencia y reformar el sistema de coparticipación.",
+        "effects": [
+          { "segmentId": "radicales-historicos", "delta": { "lla": 2, "ucr": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 2, "ninguno": -1 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 2, "ucr": -1 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-inflacion",
+    "topic": "inflacion",
+    "asker_party": "pro",
+    "text": "PRO pregunta: '¿Cómo explican que con un ajuste tan brutal la inflación tardó tanto en bajar? ¿No era mejor un programa gradual con apoyo social?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El gradualismo ya lo probaron ustedes y fracasó. El shock fue doloroso pero bajamos del 25% mensual al 2%. Los resultados están a la vista.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "pro": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "pro": -2 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 3, "pro": -2 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 2, "lla": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Logramos bajar la inflación protegiendo el crecimiento de largo plazo. El gradualismo solo funciona con un punto de partida macroeconómico sólido.",
+        "effects": [
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "pro": -1 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 2, "pro": -1 } },
+          { "segmentId": "campo-agro", "delta": { "lla": 2, "pro": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-deuda",
+    "topic": "economia",
+    "asker_party": "fi",
+    "text": "FIT-U pregunta: '¿Por qué siguen pagando una deuda contraída ilegítimamente en lugar de priorizar el hambre de millones de argentinos?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "No pagar significaría aislamiento financiero total. Ya lo vivimos con el cepo. El mundo no te financia si no cumplís tus compromisos.",
+        "effects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "fi": -2 } },
+          { "segmentId": "campo-agro", "delta": { "lla": 3, "fi": -1 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 3, "fi": -1 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 4, "lla": -3 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 2, "lla": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Renegociamos las condiciones con el FMI para que el ajuste no recaiga sobre los que menos tienen. Cumplimos pero con justicia social.",
+        "effects": [
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "fi": -1 } },
+          { "segmentId": "pobres-estructurales", "delta": { "lla": 2, "fi": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": 2, "fi": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-genero",
+    "topic": "derechos_laborales",
+    "asker_party": "fi",
+    "text": "FIT-U pregunta: '¿Cómo justifican recortar programas de género y votar en contra de políticas que protegen a las mujeres de la violencia?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "Los valores de la familia no se negocian. El Estado no debe imponer una ideología en las escuelas. Cada familia decide cómo educar a sus hijos.",
+        "effects": [
+          { "segmentId": "evangelicos", "delta": { "lla": 5, "fi": -3 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 3, "fi": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 3, "lla": -3 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 3, "lla": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": -1, "fi": 1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Respetamos la diversidad y apostamos a la educación en libertad. Las políticas de género deben surgir del consenso, no de la imposición estatal.",
+        "effects": [
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 2, "ninguno": -1 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "fi": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": 1, "fi": -1 } },
+          { "segmentId": "evangelicos", "delta": { "lla": 2, "fi": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-empleo",
+    "topic": "empleo",
+    "asker_party": "uxp",
+    "text": "UxP pregunta: '¿Cómo explican la caída del empleo registrado durante su gestión? ¿Cuándo van a dar trabajo digno a los argentinos?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "La destrucción del empleo fue obra de la inflación que heredamos. El empleo privado real ya crece. El empleo público solo ocultaba desempleo disfrazado.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "uxp": -2 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 3, "uxp": -1 } },
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 3, "lla": -2 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 2, "lla": -1 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 2, "lla": -1 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "La recuperación del empleo lleva tiempo pero ya hay señales positivas. La desregulación y la baja de impuestos generan trabajo genuino.",
+        "effects": [
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "uxp": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": 2, "uxp": -1 } },
+          { "segmentId": "campo-agro", "delta": { "lla": 2, "uxp": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deb-estado",
+    "topic": "estado",
+    "asker_party": "ucr",
+    "text": "UCR pregunta: '¿Cuál es el límite del Estado que proponen? ¿Van a privatizar también escuelas, hospitales y rutas nacionales?'",
+    "compatible_candidates": ["all"],
+    "options": [
+      {
+        "id": "opt-a",
+        "text": "El Estado debe garantizar las funciones mínimas: seguridad, justicia y salud básica. Todo lo demás funciona mejor en manos privadas y el mercado lo prueba.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "ucr": -2 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "ucr": -2 } },
+          { "segmentId": "campo-agro", "delta": { "lla": 2, "ucr": -1 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "lla": -2 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 2, "lla": -2 } }
+        ]
+      },
+      {
+        "id": "opt-b",
+        "text": "Reducimos el Estado ineficiente, no los servicios esenciales. Escuelas y hospitales públicos son intocables. La reforma apunta a la burocracia.",
+        "effects": [
+          { "segmentId": "radicales-historicos", "delta": { "lla": 3, "ucr": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "ninguno": -2 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 2, "ucr": -1 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": -1, "ucr": 1 } }
+        ]
+      }
+    ]
+  }
+]

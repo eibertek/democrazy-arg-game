@@ -1,0 +1,827 @@
+[
+  {
+    "id": "q-dolarizacion-001",
+    "topic": "economia",
+    "text": "¿Dolarizaría la economía en su primer año de mandato?",
+    "difficulty": "hard",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí. La dolarización es la única salida estructural al problema inflacionario.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "pro": -3, "uxp": -1 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "pro": -3, "ucr": -1 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "uxp": -2, "pro": -1 } },
+          { "segmentId": "pobres-estructurales", "delta": { "lla": -4, "ninguno": 4 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 3, "lla": -3 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Es el objetivo, pero primero hay que sanear las cuentas del Estado.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": -2, "pro": 2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 2, "ninguno": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "No. La soberanía monetaria es irrenunciable.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": -8, "pro": 5, "ninguno": 3 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "ninguno": -3 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 4, "lla": -4 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-banco-central-001",
+    "topic": "economia",
+    "text": "¿Cerraría el Banco Central?",
+    "difficulty": "hard",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, hay que dinamitarlo. Es la máquina de hacer billetes que destruye el ahorro.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 7, "ninguno": -7 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 3, "fi": 2, "lla": -5 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "radicales-historicos", "delta": { "ninguno": 4, "ucr": -4 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "No. Necesita una reforma profunda, no su cierre.",
+        "effects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -2, "ucr": 1, "pro": 1 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "No se toca. El Banco Central es esencial para la política monetaria soberana.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 7, "lla": -7 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-retenciones-001",
+    "topic": "campo",
+    "text": "¿Eliminaría las retenciones al campo?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, hay que eliminarlas de inmediato. El campo no puede financiar al Estado.",
+        "effects": [
+          { "segmentId": "campo-agro", "delta": { "lla": 7, "pro": 2, "ucr": -5, "uxp": -4 } },
+          { "segmentId": "clase-media-interior", "delta": { "lla": 3, "uxp": -2, "pro": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "uxp": -1, "pro": -1, "ninguno": -1 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 4, "lla": -4 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 3, "fi": 2, "lla": -5 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Reducirlas gradualmente, compensando con eficiencia del gasto público.",
+        "effects": [
+          { "segmentId": "campo-agro", "delta": { "lla": 3, "pro": 4, "ninguno": -7 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "No. Las retenciones son una herramienta redistributiva necesaria.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "campo-agro", "delta": { "ninguno": 8, "lla": -5, "pro": -3 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 4, "ninguno": -4 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-vaca-muerta-001",
+    "topic": "energia",
+    "text": "¿Cómo aprovecha Vaca Muerta para resolver la crisis energética?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Desregulando completamente el sector. La inversión privada es la única que puede desarrollarlo.",
+        "effects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 5, "pro": 1, "ucr": -3, "uxp": -3 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "pro": -3, "uxp": -1 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "lla": -5 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Con una empresa estatal fuerte que lidere la explotación y genere empleo argentino.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 4, "ninguno": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 5, "lla": -5 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Los combustibles fósiles son el pasado. Hay que invertir en energías renovables.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 5, "lla": -3, "uxp": -2 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 6, "ninguno": -6 } },
+          { "segmentId": "campo-agro", "delta": { "ninguno": 4, "lla": -2, "pro": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-litio-001",
+    "topic": "economia",
+    "text": "¿Cómo manejaría los recursos de litio, el 'oro blanco' argentino?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Abriendo el mercado a inversiones privadas internacionales sin trabas.",
+        "effects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "ninguno": -4 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 6, "lla": -6 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 3, "lla": -3 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Creando una empresa nacional del litio para capturar la renta en beneficio de todos.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "ninguno": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 4, "uxp": 2, "ninguno": -6 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Con una ley de participación de las provincias productoras en la renta minera.",
+        "effects": [
+          { "segmentId": "clase-media-interior", "delta": { "ucr": 4, "ninguno": -4 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-corrupcion-001",
+    "topic": "corrupcion",
+    "text": "Un integrante de su gabinete fue señalado por irregularidades en una licitación. ¿Qué hace?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Lo desplazo inmediatamente y pido una investigación judicial.",
+        "effects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -5, "lla": 2, "uxp": 2, "fi": 1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "ninguno": -5, "lla": 2, "uxp": 2, "fi": 1 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Espero los resultados de la investigación interna antes de tomar medidas.",
+        "effects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": 3, "lla": -1, "uxp": -1, "fi": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "ninguno": 4, "lla": -2, "uxp": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Es una operación mediática. Respaldo totalmente a mi funcionario.",
+        "effects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": 7, "lla": -3, "uxp": -4 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "ninguno": 9, "lla": -4, "uxp": -5 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-privatizaciones-001",
+    "topic": "economia",
+    "text": "¿Privatizaría empresas del Estado como Aerolíneas, YPF o el Correo?",
+    "difficulty": "hard",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí a todas. El Estado no puede administrar empresas eficientemente.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 7, "ninguno": -7 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 5, "pro": 2, "ninguno": -7 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 6, "lla": -6 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 4, "fi": 3, "lla": -7 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": 4, "fi": 2, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Aerolíneas sí, pero YPF e industrias estratégicas deben quedar en manos del Estado.",
+        "effects": [
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -2, "pro": 1, "lla": 1 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Ninguna. Son empresas del pueblo y deben seguir siéndolo.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "lla": -5 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 7, "lla": -7 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-aborto-001",
+    "topic": "genero",
+    "text": "¿Revisaría la ley de interrupción voluntaria del embarazo?",
+    "difficulty": "hard",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, impulsaría un referéndum para que la sociedad decida.",
+        "effects": [
+          { "segmentId": "evangelicos", "delta": { "lla": 5, "ninguno": -5 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 5, "lla": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 6, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "No es mi prioridad. Me concentro en la economía.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": 3, "fi": -2, "lla": -1 } },
+          { "segmentId": "evangelicos", "delta": { "ninguno": 2, "lla": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "No la tocaría. Es un derecho conquistado y no se negocia.",
+        "effects": [
+          { "segmentId": "evangelicos", "delta": { "ninguno": 7, "lla": -4, "uxp": -3 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 4, "uxp": 2, "ninguno": -6 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-planes-sociales-001",
+    "topic": "pobreza",
+    "text": "¿Qué haría con los planes sociales y la asistencia del Estado?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Los eliminaría gradualmente y los reemplazaría con empleo genuino.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "pro": -3, "uxp": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 3, "uxp": -2, "pro": -1 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 4, "uxp": -2, "ninguno": -2 } },
+          { "segmentId": "pobres-estructurales", "delta": { "lla": -7, "uxp": 4, "fi": 3 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Los mantendría con controles estrictos para evitar el clientelismo.",
+        "effects": [
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 2, "fi": 2, "ninguno": -4 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 2, "ninguno": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Los ampliaría y los convertiría en un salario universal.",
+        "effects": [
+          { "segmentId": "pobres-estructurales", "delta": { "fi": 6, "uxp": 3, "ninguno": -9 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 5, "lla": -5 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-derechos-humanos-001",
+    "topic": "derechos_humanos",
+    "text": "¿Cómo posiciona su gobierno respecto a los juicios por crímenes de lesa humanidad?",
+    "difficulty": "hard",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Los juicios deben continuar, son parte de la democracia.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 2, "uxp": 2, "ninguno": -4 } },
+          { "segmentId": "evangelicos", "delta": { "ninguno": 3, "lla": -3 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Son una causa política. Hay que revisar la figura de 'lesa humanidad'.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 7, "lla": -7 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 8, "lla": -8 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "ninguno": -4 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Son una política de venganza. Propongo una amnistía general.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 10, "lla": -10 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 10, "lla": -10 } },
+          { "segmentId": "evangelicos", "delta": { "ninguno": -3, "lla": 3 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-seguridad-001",
+    "topic": "seguridad",
+    "text": "¿Cómo combatiría el narcotráfico y la inseguridad en los grandes conurbanos?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Con las fuerzas de seguridad en las calles y penas mínimas más duras.",
+        "effects": [
+          { "segmentId": "evangelicos", "delta": { "lla": 5, "pro": -3, "yabasta": -2 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 4, "uxp": -2, "pro": -2 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "lla": 3, "uxp": -1, "pro": -1, "ninguno": -1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 4, "lla": -4 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "lla": -5 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Con inversión en educación, trabajo y prevención en los barrios vulnerables.",
+        "effects": [
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 3, "fi": 3, "ninguno": -6 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 2, "uxp": 2, "ninguno": -4 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": 3, "lla": -2, "uxp": -1 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Legalizando el consumo de drogas y desfinanciando el narcotráfico.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 6, "ninguno": -6 } },
+          { "segmentId": "evangelicos", "delta": { "ninguno": 8, "lla": -4, "uxp": -4 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": 5, "fi": -5 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-jubilaciones-001",
+    "topic": "seguridad_social",
+    "text": "Las jubilaciones perdieron 30% de poder adquisitivo en el último año. ¿Qué haría?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Actualizarlas por inflación real más un bono compensatorio inmediato.",
+        "effects": [
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 4, "ninguno": -4 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 4, "ninguno": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Reformar el sistema hacia uno de capitalización individual que no dependa del Estado.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "pro": -3, "uxp": -2 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "pro": -3, "ucr": -1 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "lla": 5, "uxp": -3, "pro": -2 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Garantizar una jubilación mínima igual al costo de la canasta básica.",
+        "effects": [
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "pobres-estructurales", "delta": { "fi": 3, "uxp": 3, "ninguno": -6 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 4, "lla": -4 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-educacion-universitaria-001",
+    "topic": "educacion",
+    "text": "¿Cómo garantizaría el financiamiento de las universidades públicas?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Con arancelamiento para quienes puedan pagar y becas para los que no.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 6, "uxp": 3, "lla": -9 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 8, "lla": -8 } },
+          { "segmentId": "radicales-historicos", "delta": { "ninguno": 4, "ucr": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "ninguno": -4 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Con fondos públicos actualizados por inflación. La educación es un derecho.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "uxp": 3, "fi": 3, "ninguno": -6 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 4, "ninguno": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Con un impuesto progresivo a los egresados universitarios de altos ingresos.",
+        "effects": [
+          { "segmentId": "izquierda-militante", "delta": { "fi": 4, "ninguno": -4 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 3, "ninguno": -3 } },
+          { "segmentId": "clase-alta", "delta": { "ninguno": 5, "lla": -3, "pro": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-relaciones-exteriores-001",
+    "topic": "internacional",
+    "text": "¿Cómo manejaría las relaciones con China, el principal socio comercial de Argentina?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "No haré negocios con regímenes comunistas. Prefiero alinearme con Occidente.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "ninguno": -5 } },
+          { "segmentId": "campo-agro", "delta": { "ninguno": 6, "lla": -3, "pro": -3 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 6, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Relaciones pragmáticas. China compra lo que producimos y eso genera trabajo.",
+        "effects": [
+          { "segmentId": "campo-agro", "delta": { "ninguno": -4, "lla": 2, "uxp": 2 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 4, "ninguno": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 3, "lla": -3 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Fortalecer la alianza con China y el BRICS como alternativa al FMI.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 6, "ninguno": -6 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 4, "ninguno": -4 } },
+          { "segmentId": "clase-alta", "delta": { "ninguno": 6, "lla": -3, "pro": -3 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-alquileres-001",
+    "topic": "vivienda",
+    "text": "Los alquileres subieron más del 200% en el último año. ¿Qué propone?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Desregular el mercado. El control de precios genera escasez de oferta.",
+        "effects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "ninguno": -4 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": 6, "lla": -6 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "ninguno": -5 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Con créditos hipotecarios UVA para que la gente pueda acceder a la vivienda propia.",
+        "effects": [
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -3, "lla": 1, "uxp": 1, "ucr": 1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": -2, "ucr": 1, "uxp": 1 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Con una ley de alquileres con actualizaciones indexadas y límites a los aumentos.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 4, "uxp": 3, "ninguno": -7 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "clase-alta", "delta": { "ninguno": 5, "lla": -3, "pro": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-esi-001",
+    "topic": "genero",
+    "text": "¿Mantendría la Educación Sexual Integral (ESI) en las escuelas?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "No. Es una imposición del Estado. Cada familia decide cómo educar a sus hijos.",
+        "effects": [
+          { "segmentId": "evangelicos", "delta": { "lla": 7, "uxp": 2, "fi": -9 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 6, "lla": -6 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 7, "lla": -7 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Sí, pero revisando algunos contenidos que generan controversia.",
+        "effects": [
+          { "segmentId": "evangelicos", "delta": { "ninguno": -2, "lla": 1, "uxp": 1 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": 3, "fi": -3 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Absolutamente. La ESI salva vidas y es obligatoria en todos los niveles educativos.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 4, "uxp": 3, "ninguno": -7 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "evangelicos", "delta": { "ninguno": 7, "lla": -4, "uxp": -3 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-reforma-judicial-001",
+    "topic": "instituciones",
+    "text": "¿Reformaría el Poder Judicial, incluyendo la Corte Suprema?",
+    "difficulty": "hard",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, con elección popular de jueces para que rindan cuentas al pueblo.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "ninguno": -5 } },
+          { "segmentId": "radicales-historicos", "delta": { "ninguno": 5, "ucr": -5 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "ninguno": 4, "lla": -2, "uxp": -2 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Con un consejo de la magistratura más transparente y meritocrático.",
+        "effects": [
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 4, "ninguno": -4 } },
+          { "segmentId": "clase-media-bonaerense", "delta": { "ninguno": -2, "ucr": 1, "lla": 1 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "La justicia es independiente. No me entrometo en otro poder del Estado.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": -3, "ninguno": 3 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-pami-001",
+    "topic": "salud",
+    "text": "PAMI tiene deudas millonarias con clínicas y farmacias. ¿Cómo lo resolvería?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Privatizando la gestión del PAMI, dejando solo la regulación estatal.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "ninguno": -4 } },
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 6, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Con mayor financiamiento público y auditorías permanentes a los prestadores.",
+        "effects": [
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 3, "ninguno": -3 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 3, "ninguno": -3 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Convirtiendo PAMI en una obra social universal financiada con impuesto a la renta.",
+        "effects": [
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "pobres-estructurales", "delta": { "fi": 3, "uxp": 3, "ninguno": -6 } },
+          { "segmentId": "clase-alta", "delta": { "ninguno": 5, "lla": -3, "pro": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-cambio-climatico-001",
+    "topic": "ambiente",
+    "text": "¿Cómo posiciona a Argentina frente al cambio climático y los compromisos del Acuerdo de París?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "El cambio climático es un invento de la izquierda. Argentina debe explotar sus recursos.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 5, "ninguno": -5 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 6, "lla": -6 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 6, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Cumplir los compromisos mientras desarrollamos energías renovables y exportamos litio.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": -3, "uxp": 2, "fi": 1 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Es urgente. Transición energética ya: cerrar plantas de carbón y subsidiar solar y eólica.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "ninguno": -5 } },
+          { "segmentId": "campo-agro", "delta": { "ninguno": 4, "lla": -2, "pro": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-mineria-001",
+    "topic": "ambiente",
+    "text": "¿Apoya la megaminería en provincias como San Juan y Mendoza?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, sin restricciones ambientales que ahuyenten inversiones.",
+        "effects": [
+          { "segmentId": "clase-alta", "delta": { "lla": 4, "pro": 2, "ninguno": -6 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 5, "lla": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 6, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Con controles ambientales estrictos y participación de las comunidades.",
+        "effects": [
+          { "segmentId": "clase-media-interior", "delta": { "ucr": 3, "ninguno": -3 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 2, "ninguno": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "No. El agua vale más que el oro. Prohibiría la megaminería contaminante.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "fi": 6, "ninguno": -6 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 6, "ninguno": -6 } },
+          { "segmentId": "clase-media-interior", "delta": { "ninguno": 3, "lla": -2, "pro": -1 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-reforma-estado-001",
+    "topic": "economia",
+    "text": "¿Cuántos ministerios y organismos del Estado eliminaría?",
+    "difficulty": "medium",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "La mayoría. El Estado actual es una casta parasitaria que vive a expensas del sector privado.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 8, "ninguno": -8 } },
+          { "segmentId": "clase-alta", "delta": { "lla": 5, "ninguno": -5 } },
+          { "segmentId": "pobres-estructurales", "delta": { "uxp": 4, "fi": 3, "lla": -7 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 6, "lla": -6 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Fusionaría algunos ministerios redundantes para bajar costos sin afectar servicios.",
+        "effects": [
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 3, "ninguno": -3 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "ninguno": -3, "lla": 1, "ucr": 2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Ninguno. El Estado debe ampliarse, no achicarse.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 7, "lla": -7 } },
+          { "segmentId": "indecisos-apoliticos", "delta": { "ninguno": 4, "uxp": -2, "fi": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-cgb-001",
+    "topic": "trabajo",
+    "text": "La CGT convoca a un paro general si avanzas con la reforma laboral. ¿Qué hacés?",
+    "difficulty": "hard",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "El paro es un derecho, pero la reforma va igual. La gente eligió un cambio.",
+        "effects": [
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 6, "ninguno": -6 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "lla": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 5, "lla": -5 } },
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 5, "lla": -5 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Llamo a paritarias urgentes y negocio con la CGT antes de enviar el proyecto.",
+        "effects": [
+          { "segmentId": "peronismo-pj", "delta": { "uxp": 3, "ninguno": -3 } },
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 3, "ninguno": -3 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 4, "lla": -4 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Retiro el proyecto. No voy a confrontar con los trabajadores.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 5, "ninguno": -5 } },
+          { "segmentId": "izquierda-militante", "delta": { "fi": 4, "ninguno": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "ninguno": 7, "lla": -7 } },
+          { "segmentId": "clase-alta", "delta": { "ninguno": 5, "lla": -3, "pro": -2 } }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q-criptomonedas-001",
+    "topic": "economia",
+    "text": "¿Regularía o promovería el uso de criptomonedas en Argentina?",
+    "difficulty": "easy",
+    "compatible_candidates": ["milei", "kicillof", "bregman"],
+    "options": [
+      {
+        "id": "a",
+        "text": "Las promovería activamente. La gente tiene derecho a usar el dinero que quiera.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "lla": 4, "ninguno": -4 } },
+          { "segmentId": "libertarios-convencidos", "delta": { "lla": 4, "ninguno": -4 } }
+        ]
+      },
+      {
+        "id": "b",
+        "text": "Con un marco regulatorio claro para proteger a los usuarios.",
+        "effects": [
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": -2, "ucr": 1, "lla": 1 } },
+          { "segmentId": "radicales-historicos", "delta": { "ucr": 2, "ninguno": -2 } }
+        ]
+      },
+      {
+        "id": "c",
+        "text": "Son instrumentos de especulación financiera. Las regularía estrictamente.",
+        "effects": [
+          { "segmentId": "kirchnerismo-duro", "delta": { "uxp": 3, "ninguno": -3 } },
+          { "segmentId": "jovenes-urbanos", "delta": { "ninguno": 3, "fi": -3 } }
+        ]
+      }
+    ]
+  }
+]
