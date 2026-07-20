@@ -1,19 +1,20 @@
 import type { NextConfig } from "next";
 
+const isProd = process.env.NODE_ENV === "production";
+
 const nextConfig: NextConfig = {
-  // Permite que el site principal embeba esta app vía rewrite/iframe
+  // Sirve todos los assets (_next/static) desde el dominio propio del juego
+  // para que funcione correctamente cuando se proxea desde eibertek.com.ar/democrazy
+  assetPrefix: isProd ? "https://democrazy.eibertek.com.ar" : "",
+
   async headers() {
     return [
       {
         source: "/:path*",
         headers: [
           {
-            key: "X-Frame-Options",
-            value: "ALLOW-FROM https://eibertek.com",
-          },
-          {
             key: "Content-Security-Policy",
-            value: "frame-ancestors 'self' https://eibertek.com http://localhost:3000",
+            value: "frame-ancestors 'self' https://eibertek.com.ar https://www.eibertek.com.ar http://localhost:3000",
           },
         ],
       },
